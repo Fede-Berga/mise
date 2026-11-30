@@ -48,7 +48,7 @@ services:
           memory: 256M
 
   nats:
-    image: nats:2.12
+    image: nats:2.15
     container_name: mise-nats
     command:
       - "-js"
@@ -159,7 +159,7 @@ services:
           memory: 256M
 
   clickhouse:
-    image: clickhouse/clickhouse-server:26.6
+    image: clickhouse/clickhouse-server:26.7
     container_name: mise-clickhouse
     ports:
       - "8123:8123"
@@ -179,7 +179,7 @@ services:
           memory: 512M
 
   meilisearch:
-    image: getmeili/meilisearch:v1.55
+    image: getmeili/meilisearch:v1.58
     container_name: mise-meilisearch
     environment:
       MEILI_NO_ANALYTICS: "true"
