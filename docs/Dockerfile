@@ -1,4 +1,4 @@
-FROM python:3.12-alpine AS builder
+FROM python:3.15-alpine AS builder
 
 WORKDIR /build
 
@@ -10,7 +10,7 @@ COPY docs /build/docs
 
 RUN mkdocs build --strict --site-dir /build/site
 
-FROM nginx:1.29-alpine AS runtime
+FROM nginx:1.31-alpine AS runtime
 
 COPY --from=builder /build/site /usr/share/nginx/html
 
