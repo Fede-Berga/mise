@@ -131,7 +131,7 @@ services:
           memory: 256M
 
   nats:
-    image: nats:2.12-alpine
+    image: nats:2.15-alpine
     container_name: mise-nats
     command:
       - "-js"
@@ -192,7 +192,7 @@ services:
           memory: 512M
 
   traefik:
-    image: traefik:v3.6
+    image: traefik:v3.8
     container_name: mise-traefik
     command:
       - "--api.insecure=true"
